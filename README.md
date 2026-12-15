@@ -7,5 +7,5 @@ Le bâtiment de **Véronique**, la secrétaire. Redwane lui parle directement (s
 - `todo/` : la to-do unique et triée.
 - `agenda/` : comment elle remplit Google Agenda.
 - `mails/` : lecture et brouillons des mails pro.
-- `briefs/` : brief du matin, du soir, bilan du dimanche.
+- `.claude/skills/` : les briefs (brief-matin, brief-soir, bilan-dimanche).
 - `HISTORIQUE.md` : journal.
