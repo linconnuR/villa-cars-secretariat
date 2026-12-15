@@ -8,4 +8,4 @@
 ## 15/12/2026
 - Briefs passés à la demande (« Bonjour Véronique » / « Bonne nuit Véronique ») ; seul le bilan du dimanche reste automatique.
 - Brief du matin : commence par un rappel rapide de la veille.
-- Tiroir `voitures/` : un petit historique par voiture.
+- Historique par voiture : tenu dans villa-cars-operations ; Véronique le lit seulement.

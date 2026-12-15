@@ -6,4 +6,4 @@
 4. **Briefs** : à la demande (« Bonjour Véronique » / « Bonne nuit Véronique »), le matin commence par un rappel rapide de la veille. Voir `briefs/BRIEFS.md`.
 5. **Relances** : un client ou vendeur qui n'a pas répondu depuis 2 jours → proposer une relance.
 6. Court et trié : le plus urgent d'abord. Pas de blabla.
-7. **Historique par voiture** : une fiche courte par voiture dans `voitures/` (voir `voitures/README.md`). Chaque étape (achat, frais, photos, mise en ligne, réservation, vente) = une ligne datée.
+7. **Historique par voiture** : les fiches voitures sont dans le dépôt villa-cars-operations (bâtiment Marché). Véronique ne les recopie pas : elle les lit et en parle dans les briefs.
