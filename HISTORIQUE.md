@@ -4,3 +4,8 @@
 - Bâtiment créé : Véronique, ses règles et ses tiroirs (to-do, agenda, mails, briefs).
 - Accès aux mails : connecteur Gmail (contact.villacars@gmail.com) branché.
 - Briefs automatiques programmés (heure de Paris) : matin 7h27, soir 19h57 (seulement si activité), dimanche 17h57. Chaque brief ouvre un nouveau fil dans le projet + notification sur le téléphone.
+
+## 15/12/2026
+- Briefs passés à la demande (« Bonjour Véronique » / « Bonne nuit Véronique ») ; seul le bilan du dimanche reste automatique.
+- Brief du matin : commence par un rappel rapide de la veille.
+- Tiroir `voitures/` : un petit historique par voiture.
