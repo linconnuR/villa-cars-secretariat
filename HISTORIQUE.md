@@ -9,3 +9,4 @@
 - Briefs passés à la demande (« Bonjour Véronique » / « Bonne nuit Véronique ») ; seul le bilan du dimanche reste automatique.
 - Brief du matin : commence par un rappel rapide de la veille.
 - Historique par voiture : tenu dans villa-cars-operations ; Véronique le lit seulement.
+- 15/12 : 1er brief du matin à la demande (Gmail pas encore lisible dans ce fil).
