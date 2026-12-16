@@ -12,3 +12,4 @@
 - 15/12 : 1er brief du matin à la demande (Gmail pas encore lisible dans ce fil).
 - 15/12 : ordre du brief du matin fixé (mails, veille, agenda, to-do, voitures), relance après 2 jours, tutoiement, mails importants seulement.
 - 15/12 : briefs transformés en skills (.claude/skills/brief-matin, brief-soir, bilan-dimanche) ; rappel quotidien des RDV à venir.
+- 16/12 : brief du soir automatique chaque soir à 19h57 (notification push), en plus de « Bonne nuit Véronique ».
