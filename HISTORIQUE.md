@@ -14,3 +14,4 @@
 - 15/12 : briefs transformés en skills (.claude/skills/brief-matin, brief-soir, bilan-dimanche) ; rappel quotidien des RDV à venir.
 - 16/12 : brief du soir automatique chaque soir à 19h57 (notification push), en plus de « Bonne nuit Véronique ».
 - 16/12 : « Bonne nuit Véronique » supprimé ; le brief du soir est seulement automatique à 19h57.
+- 16/12 : brief du soir (Clio 850 € accepté + airbag, 206 en attente de carte grise ; aucun mail, agenda vide) ; to-do : ajout des 2 suivis voitures.
