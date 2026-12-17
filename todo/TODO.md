@@ -6,6 +6,7 @@
 
 - [ ] (ajouté 16/12) Clio 2 (Sedan, 850 € accepté) : attendre carte grise + contrôle technique du 29/09 + facture distribution ; demander si le témoin airbag est allumé. Pas de déplacement sans les 3 documents.
 - [ ] (ajouté 16/12) 206 (Saint-Soupplets, 600 €) : attendre photo carte grise + certificat de non-gage. Sans carte grise → abandon.
+- [ ] (ajouté 17/12) Polo Troyes (1 580 €) : envoyer le message au vendeur (offre 1 200 € max + carte grise, CT, facture distribution, cause de la clim).
 
 ## 🟠 Cette semaine
 - [ ] (ajouté 15/12) Commencer la conception visuelle du QG virtuel de l'entreprise (style man cave / loft entrepôt, sérieux et premium).

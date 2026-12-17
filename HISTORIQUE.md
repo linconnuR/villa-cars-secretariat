@@ -15,3 +15,6 @@
 - 16/12 : brief du soir automatique chaque soir à 19h57 (notification push), en plus de « Bonne nuit Véronique ».
 - 16/12 : « Bonne nuit Véronique » supprimé ; le brief du soir est seulement automatique à 19h57.
 - 16/12 : brief du soir (Clio 850 € accepté + airbag, 206 en attente de carte grise ; aucun mail, agenda vide) ; to-do : ajout des 2 suivis voitures.
+
+## 17/12/2026
+- 17/12 : brief du soir (Polo Troyes analysée, offre 1 200 € max ; Clio et 206 toujours en attente des papiers ; aucun mail, agenda vide) ; to-do : ajout suivi Polo, relance transfert mails OVH.
