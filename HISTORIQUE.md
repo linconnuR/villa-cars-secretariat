@@ -18,3 +18,6 @@
 
 ## 17/12/2026
 - 17/12 : brief du soir (Polo Troyes analysée, offre 1 200 € max ; Clio et 206 toujours en attente des papiers ; aucun mail, agenda vide) ; to-do : ajout suivi Polo, relance transfert mails OVH.
+
+## 18/12/2026
+- 18/12 : brief du soir non envoyé (aucune activité : pas de fil, pas de commit, aucun mail, agenda vide).
